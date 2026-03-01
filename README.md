@@ -1,5 +1,9 @@
 # 🎮 Tic Tac Toe – CS50 Final Project
 
+## 🌐 Live Website
+Play the game here:
+👉 https://pappuravidas47.github.io/Tic-Tac-Toe/
+
 #### 📹 Video Demo
 
 [https://youtu.be/qX_Zg6fi8FA?si=Em66y0nuKdY66qim](https://youtu.be/qX_Zg6fi8FA?si=Em66y0nuKdY66qim)
